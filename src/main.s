@@ -5,6 +5,8 @@
 _set_bit:                               ## @set_bit
 	.cfi_startproc
 ## %bb.0:
+
+
 	pushq	%rbp
 	.cfi_def_cfa_offset 16
 	.cfi_offset %rbp, -16
