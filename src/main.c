@@ -2,7 +2,7 @@
 #include <stdint.h>
 #include <stdbool.h>
 
-// Define Bit Positions
+// New define
 #define BIT_SYSTEM_READY  0
 #define BIT_SENSOR_ACTIVE 1
 #define BIT_ERROR_FLAG    2
@@ -15,6 +15,8 @@ void set_bit(uint32_t *reg, uint8_t bit_pos) {
     uint32_t bit_to_set = 1U<<bit_pos;
     *reg |= bit_to_set;
 }
+
+// Change in code
 
 void clear_bit(uint32_t *reg, uint8_t bit_pos) {
     uint32_t bit_to_clear = 1U<<bit_pos;
